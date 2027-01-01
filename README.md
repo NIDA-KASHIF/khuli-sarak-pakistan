@@ -1,5 +1,9 @@
 # Khuli Sarak Pakistan
 
+by Nida Kashif
+
+![Khuli Sarak Pakistan](preview.jpg)
+
 An open world 3D driving game set in Pakistan. It runs in the browser, on phone, tablet or computer, with nothing to install.
 
 **Play:** https://nida-kashif.github.io/khuli-sarak-pakistan/
@@ -41,7 +45,7 @@ On a phone or tablet, use the on-screen joystick and buttons.
 
 ## Install it as an app
 
-Open the play link and press **App install karo** on the start screen.
+Open the play link and press **Install karo** on the start screen.
 
 - **Android:** press Install when Chrome asks, or use the browser menu and choose Install app
 - **iPhone and iPad:** in Safari, press Share, then Add to Home Screen
