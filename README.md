@@ -39,9 +39,14 @@ On a phone or tablet, use the on-screen joystick and buttons.
 | H | Horn |
 | M / J / T | Map / jobs / friends |
 
-## Play offline
+## Install it as an app
 
-Download `index.html` and open it in a browser. Playing with friends needs the internet.
+Open the play link and press **App install karo** on the start screen.
+
+- **Android:** press Install when Chrome asks, or use the browser menu and choose Install app
+- **iPhone and iPad:** in Safari, press Share, then Add to Home Screen
+
+After the first visit the game also opens without internet. Playing with friends needs a connection.
 
 ## Credits
 
