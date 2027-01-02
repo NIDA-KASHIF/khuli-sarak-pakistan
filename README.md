@@ -22,7 +22,7 @@ An open world 3D driving game set in Pakistan. It runs in the browser, on phone,
 
 ## What you can do
 
-- Drive cars, an SUV, a jeep, a truck, a tractor, a quad bike and a sports bike, ride a camel, take a boat or fly a helicopter
+- Drive an old sedan, a long classic coupe, a retro sports car, a race car, a mountain 4x4, an SUV, a jeep, a truck, a tractor, a quad bike and a sports bike, ride a camel, take a boat or fly a helicopter
 - Pick one of four truck-art rickshaws
 - Switch to first person, on foot or in any vehicle
 - Run races and jobs, and collect items on each map
