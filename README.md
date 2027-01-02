@@ -16,7 +16,7 @@ An open world 3D driving game set in Pakistan. It runs in the browser, on phone,
 | Wah Cantt | Aslam Market, Markazi Masjid |
 | Lahore | Badshahi Masjid, Minar-e-Pakistan, Food Street, kites |
 | Murree | Mall Road, GPO Chowk, snow |
-| Karachi | Clifton Sea View, Abdullah Shah Ghazi, the sea |
+| Karachi | Clifton Sea View, Shah Faisal Colony with Shama Shopping Center, and Gulistan-e-Johar |
 | Cholistan | Qila Derawar, dunes, camels |
 | Jungle Road | A made-up winding forest road |
 
