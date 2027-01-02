@@ -12,7 +12,7 @@ An open world 3D driving game set in Pakistan. It runs in the browser, on phone,
 
 | Map | What is there |
 | --- | --- |
-| Islamabad | Centaurus, Jinnah Avenue, Faisal Masjid |
+| Islamabad | Centaurus to Faisal Masjid and the Margalla Hills: F-6, F-7, F-8, E-7, E-8, G-7 and Blue Area |
 | Wah Cantt | Aslam Market, Markazi Masjid |
 | Lahore | Badshahi Masjid, Minar-e-Pakistan, Food Street, kites |
 | Murree | Mall Road, GPO Chowk, snow |
